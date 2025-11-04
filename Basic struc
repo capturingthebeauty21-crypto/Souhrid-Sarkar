@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Souhrid Sarkar - Molecular Biology Scientist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header id="hero">
+        <h1>Souhrid Sarkar</h1>
+        <p>Scientist in Molecular Biology | Bridging Research and Innovation</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Antibodies aren't just reagents—they're promises. [Full bio from CV]</p>
+    </section>
+    <!-- Add other sections similarly -->
+    <footer>
+        <p>&copy; 2025 Souhrid Sarkar</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
